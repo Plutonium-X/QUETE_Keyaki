@@ -1,0 +1,23 @@
+IF
+NumDead("kzmtcre",1)
+Global("kzhuoyan","AR0706",1)
+THEN
+RESPONSE #100
+SetGlobal("kzhuoyan","AR0706",2)
+Continue()
+END
+
+
+IF
+NumDead("SHOP02",1)
+OR(2)
+Global("kzchangbin","GLOBAL",6)
+Global("kzchangbin","GLOBAL",7)
+THEN
+RESPONSE #100
+GiveItemCreate("kzhuosh",Player1,1,0,0)
+DisplayStringHead(Player1,@118) 
+SetGlobal("kzchangbin","GLOBAL",8)
+AddJournalEntry(@10026,QUEST)
+Continue()
+END

@@ -1,0 +1,11 @@
+IF
+PartyHasItem("kzmimaz")
+Global("kzjingzi","kzcl06",4)
+THEN 
+RESPONSE #100
+DisplayStringHead(Player1,@216)
+CreateVisualEffect("callligh",[210.388])
+PlaySound("CAS_P08")
+SetGlobal("kzjingzi","kzcl06",5)
+SetGlobal("kzpingshou","GLOBAL",22)
+END

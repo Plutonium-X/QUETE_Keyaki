@@ -1,0 +1,468 @@
+BACKUP  ~Keyaki/backup~
+AUTHOR  ~Merzbau~
+VERSION ~4.6~
+README  ~Keyaki/Translations/%s/readme.txt~
+
+ALWAYS
+  ACTION_IF GAME_IS ~eet~ BEGIN
+    OUTER_SET bg2_chapter = 12
+  END ELSE BEGIN
+    OUTER_SET bg2_chapter = 0
+  END
+  OUTER_FOR (i=1; i<=10; i=i+1) BEGIN
+    OUTER_SET bg2_chapter = bg2_chapter + 1
+    OUTER_TEXT_SPRINT name_source ~bg2_chapter_%i%~
+    OUTER_SET EVAL ~%name_source%~ = bg2_chapter
+  END
+
+ACTION_DEFINE_ARRAY kznoconvert BEGIN Setup END
+ACTION_DEFINE_ARRAY kzreload BEGIN END
+
+  LAF HANDLE_CHARSETS
+    INT_VAR
+      infer_charsets = 1
+	  from_utf8 = 1
+    STR_VAR
+      tra_path = EVAL ~%MOD_FOLDER%/Translations~
+      noconvert_array = kznoconvert
+      reload_array = kzreload
+  END
+END
+
+AUTO_TRA ~Keyaki/Translations/%s~
+
+LANGUAGE ~Chinese~
+         ~Schinese~
+         ~Keyaki/Translations/Schinese/Setup.tra~
+		 
+LANGUAGE ~Français~
+         ~French~
+         ~Keyaki/Translations/French/Setup.tra~
+
+
+BEGIN @0
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+LOAD_TRA ~Keyaki/Translations/%LANGUAGE%/Setup.tra~
+ADD_JOURNAL @10000 @10001 @10002 @10003 @10004 @10005 @10006 @10007 @10008 @10009 @10010 @10011 @10012 @10013 @10014 @10015 @10016 @10017 @10018 @10019 @10020 @10021 @10022 @10023 @10024 @10025 @10026 @10027 @10028 @10029 @10030 @10031 @10032 @10033 @10034 @10035 @10036 @10037 @10038 @10039 @10040 @10041
+USING ~Keyaki/Translations/%LANGUAGE%/Setup.tra~
+END
+
+APPEND ~state.ids~
+~0x80101FEF CD_STATE_NOTVALID~
+UNLESS ~CD_STATE_NOTVALID~
+
+LAF HANDLE_AUDIO END
+
+COPY ~Keyaki/creatures/kzdscre.cre~ ~override~
+  SAY NAME1 @1 
+  SAY NAME2 @1 
+  SAY SELECT_COMMON1 @125
+  SAY SELECT_COMMON2 @108 
+  SAY SELECT_COMMON3 @109 
+
+COPY ~Keyaki/creatures/kzpscre.cre~ ~override~
+  SAY NAME1 @2 
+  SAY NAME2 @2 
+  SAY SELECT_COMMON1 @110 
+  SAY SELECT_COMMON2 @111
+  SAY SELECT_COMMON3 @117
+
+COPY ~Keyaki/creatures/kzjjcre.cre~ ~override~
+  SAY NAME1 @3 
+  SAY NAME2 @3 
+  SAY SELECT_COMMON1 @115 
+  SAY SELECT_COMMON2 @114
+  SAY SELECT_COMMON3 @116
+
+COPY ~Keyaki/creatures/kzljcre.cre~ ~override~
+  SAY NAME1 @4 
+  SAY NAME2 @4 
+  SAY SELECT_COMMON1 @120 
+  SAY SELECT_COMMON2 @121
+  SAY SELECT_COMMON3 @122
+
+COPY ~Keyaki/creatures/kzlzcre.cre~ ~override~
+  SAY NAME1 @5 
+  SAY NAME2 @5 
+  SAY SELECT_COMMON1 @126 
+  SAY SELECT_COMMON2 @127
+  SAY SELECT_COMMON3 @128
+
+COPY ~Keyaki/creatures/kzswcre.cre~ ~override~
+  SAY NAME1 @6 
+  SAY NAME2 @6 
+  SAY SELECT_COMMON1 @130 
+  SAY SELECT_COMMON2 @131
+  SAY SELECT_COMMON3 @132
+
+COPY ~Keyaki/creatures/kzqbcre.cre~ ~override~
+  SAY NAME1 @9 
+  SAY NAME2 @9 
+  SAY SELECT_COMMON1 @146
+  SAY SELECT_COMMON2 @147
+  SAY SELECT_COMMON3 @148
+
+COPY ~Keyaki/creatures/kzwfcre.cre~ ~override~
+  SAY NAME1 @12 
+  SAY NAME2 @12
+  SAY SELECT_COMMON1 @152
+  SAY SELECT_COMMON2 @153
+  SAY SELECT_COMMON3 @154
+
+COPY ~Keyaki/creatures/kzcbcre.cre~ ~override~
+  SAY NAME1 @13
+  SAY NAME2 @13
+  SAY SELECT_COMMON1 @168
+  SAY SELECT_COMMON2 @169
+  SAY SELECT_COMMON3 @170
+
+COPY ~Keyaki/creatures/kzsqcre.cre~ ~override~
+  SAY NAME1 @14
+  SAY NAME2 @14
+  SAY SELECT_COMMON1 @174
+  SAY SELECT_COMMON2 @173
+  SAY SELECT_COMMON3 @175
+
+COPY ~Keyaki/creatures/kzxzcre.cre~ ~override~
+  SAY NAME1 @16
+  SAY NAME2 @16
+  SAY SELECT_COMMON1 @181
+  SAY SELECT_COMMON2 @179
+  SAY SELECT_COMMON3 @180
+
+COPY ~Keyaki/creatures/kzgzcre.cre~ ~override~
+  SAY NAME1 @7 
+  SAY NAME2 @7
+
+COPY ~Keyaki/creatures/kzcpcre.cre~ ~override~
+  SAY NAME1 @8 
+  SAY NAME2 @8
+
+COPY ~Keyaki/creatures/kzyscre.cre~ ~override~
+  SAY NAME1 @10 
+  SAY NAME2 @10
+
+COPY ~Keyaki/creatures/kzkncre.cre~ ~override~
+  SAY NAME1 @11 
+  SAY NAME2 @11
+
+COPY ~Keyaki/creatures/kzmtcre.cre~ ~override~
+  SAY NAME1 @15
+  SAY NAME2 @15
+
+COPY ~Keyaki/creatures/kzxbcre.cre~ ~override~
+  SAY NAME1 @17
+  SAY NAME2 @17
+
+COPY ~Keyaki/creatures/kzb1cre.cre~ ~override~
+  SAY NAME1 @18
+  SAY NAME2 @18
+
+COPY ~Keyaki/creatures/kzb2cre.cre~ ~override~
+  SAY NAME1 @18
+  SAY NAME2 @18
+
+COPY ~Keyaki/creatures/kzbscre.cre~ ~override~
+  SAY NAME1 @19
+  SAY NAME2 @19
+
+COPY ~Keyaki/creatures/kzbycre.cre~ ~override~
+  SAY NAME1 @20
+  SAY NAME2 @20
+
+COPY ~Keyaki/creatures/kzglcre.cre~ ~override~
+  SAY NAME1 @21
+  SAY NAME2 @21
+
+COPY ~Keyaki/creatures/kztycre.cre~ ~override~
+  SAY NAME1 @23
+  SAY NAME2 @23
+
+COPY ~Keyaki/creatures/kzt2cre.cre~ ~override~
+  SAY NAME1 @23
+  SAY NAME2 @23
+
+COPY ~Keyaki/creatures/kzt3cre.cre~ ~override~
+  SAY NAME1 @23
+  SAY NAME2 @23
+
+COPY ~Keyaki/creatures/kzxnver.cre~ ~override~
+  SAY NAME1 @25
+  SAY NAME2 @25
+
+COPY ~Keyaki/creatures/kzshzhe.cre~ ~override~
+  SAY NAME1 @26
+  SAY NAME2 @26
+
+COPY_EXISTING ~shop02.cre~ ~override~
+WRITE_ASCII 0x280 ~shop02~ #32
+BUT_ONLY_IF_IT_CHANGES
+
+
+COMPILE ~Keyaki/Dialogues/kzupdlg.d~
+COMPILE ~Keyaki/Dialogues/kzupdl1.d~
+
+COMPILE EVALUATE_BUFFER
+
+        ~Keyaki/Dialogues/kzpsdlg.d~
+        ~Keyaki/Dialogues/kzjjdlg.d~
+        ~Keyaki/Dialogues/kzljdlg.d~ 
+        ~Keyaki/Dialogues/kzlzdlg.d~
+		~Keyaki/Dialogues/kzswdlg.d~
+		~Keyaki/Dialogues/kzcbdlg.d~
+        ~Keyaki/Dialogues/kzdsdlg.d~
+        ~Keyaki/Dialogues/kzcpdlg.d~
+		~Keyaki/Dialogues/kzqbdlg.d~
+		~Keyaki/Dialogues/kzysdlg.d~
+		~Keyaki/Dialogues/kzwfdlg.d~
+		~Keyaki/Dialogues/kzsqdlg.d~
+		~Keyaki/Dialogues/kzxzdlg.d~
+		~Keyaki/Dialogues/kzbydlg.d~
+		~Keyaki/Dialogues/kzgldlg.d~
+
+COMPILE EVALUATE_BUFFER
+
+        ~Keyaki/SCRIPTS/KZCL01.baf~
+        ~Keyaki/SCRIPTS/KZCL02.baf~
+        ~Keyaki/SCRIPTS/KZCL03.baf~
+        ~Keyaki/SCRIPTS/KZCL04.baf~
+        ~Keyaki/SCRIPTS/KZCL05.baf~
+        ~Keyaki/SCRIPTS/KZCL06.baf~
+        ~Keyaki/SCRIPTS/KZCL07.baf~
+        ~Keyaki/SCRIPTS/KZSL01.baf~
+        ~Keyaki/SCRIPTS/KZSL02.baf~
+        ~Keyaki/SCRIPTS/KZSL03.baf~
+        ~Keyaki/SCRIPTS/KZSL04.baf~
+        ~Keyaki/SCRIPTS/KZSL05.baf~
+        ~Keyaki/SCRIPTS/KZSL06.baf~
+        ~Keyaki/SCRIPTS/KZSL07.baf~
+        ~Keyaki/SCRIPTS/KZSL08.baf~
+        ~Keyaki/SCRIPTS/KZSL10.baf~
+        ~Keyaki/SCRIPTS/KZSL11.baf~
+        ~Keyaki/SCRIPTS/KZSL12.baf~
+        ~Keyaki/SCRIPTS/KZSL13.baf~
+		~Keyaki/SCRIPTS/KZSL14.baf~
+		~Keyaki/SCRIPTS/KZSL15.baf~
+		~Keyaki/SCRIPTS/KZSL16.baf~
+		~Keyaki/SCRIPTS/KZSL17.baf~
+		~Keyaki/SCRIPTS/KZSL18.baf~
+		~Keyaki/SCRIPTS/KZSL19.baf~
+        ~Keyaki/SCRIPTS/KZCUTC1.baf~
+        ~Keyaki/SCRIPTS/KZCUTC2.baf~
+        ~Keyaki/SCRIPTS/KZCUTC3.baf~
+        ~Keyaki/SCRIPTS/KZCUTFY.baf~
+        ~Keyaki/SCRIPTS/KZCUTG1.baf~
+        ~Keyaki/SCRIPTS/KZCUTG2.baf~
+        ~Keyaki/SCRIPTS/KZCUTHY.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ0.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ1.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ2.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ3.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ4.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ5.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ6.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ7.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ8.baf~
+        ~Keyaki/SCRIPTS/KZCUTJ9.baf~
+        ~Keyaki/SCRIPTS/KZCUTJS.baf~
+        ~Keyaki/SCRIPTS/KZCUTKN.baf~
+        ~Keyaki/SCRIPTS/KZCUTTC.baf~
+        ~Keyaki/SCRIPTS/KZCUTW1.baf~
+        ~Keyaki/SCRIPTS/KZCUTW2.baf~
+        ~Keyaki/SCRIPTS/KZCUTXJ.baf~
+        ~Keyaki/SCRIPTS/KZSCPLZ.baf~
+        ~Keyaki/SCRIPTS/KZSCPQB.baf~
+        ~Keyaki/SCRIPTS/KZSCPCB.baf~
+        ~Keyaki/SCRIPTS/KZSCPXZ.baf~
+        ~Keyaki/SCRIPTS/KZXNVER.baf~
+        ~Keyaki/SCRIPTS/KZSHZHE.baf~
+
+EXTEND_TOP    ~AR0700.bcs~ ~Keyaki/scripts/AR0700.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR0500.bcs~ ~Keyaki/scripts/AR0500.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR0400.bcs~ ~Keyaki/scripts/AR0400.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR1000.bcs~ ~Keyaki/scripts/AR1000.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR0334.bcs~ ~Keyaki/scripts/AR0334.baf~ EVALUATE_BUFFER
+
+ACTION_FOR_EACH areaname IN ~AR0319~ ~AR0706~ BEGIN
+ACTION_IF FILE_EXISTS_IN_GAME ~%areaname%.bcs~ THEN BEGIN
+EXTEND_TOP ~%areaname%.bcs~ ~Keyaki/scripts/%areaname%.baf~ EVALUATE_BUFFER
+END ELSE BEGIN
+COMPILE EVALUATE_BUFFER ~Keyaki/scripts/%areaname%.baf~
+END
+END
+
+COPY ~Keyaki/areas/KZCL01.are~  ~override/KZCL01.are~
+COPY ~Keyaki/areas/KZCL02.are~  ~override/KZCL02.are~
+COPY ~Keyaki/areas/KZCL03.are~  ~override/KZCL03.are~
+COPY ~Keyaki/areas/KZCL04.are~  ~override/KZCL04.are~
+COPY ~Keyaki/areas/KZCL05.are~  ~override/KZCL05.are~
+COPY ~Keyaki/areas/KZCL06.are~  ~override/KZCL06.are~
+COPY ~Keyaki/areas/KZCL07.are~  ~override/KZCL07.are~
+COPY ~Keyaki/areas/KZCL01.WED~  ~override/KZCL01.WED~
+COPY ~Keyaki/areas/KZCL02.WED~  ~override/KZCL02.WED~
+COPY ~Keyaki/areas/KZCL03.WED~  ~override/KZCL03.WED~
+COPY ~Keyaki/areas/KZCL04.WED~  ~override/KZCL04.WED~
+COPY ~Keyaki/areas/KZCL05.WED~  ~override/KZCL05.WED~
+COPY ~Keyaki/areas/KZCL06.WED~  ~override/KZCL06.WED~
+COPY ~Keyaki/areas/KZCL07.WED~  ~override/KZCL07.WED~
+COPY ~Keyaki/areas/KZCL01HT.BMP~  ~override/KZCL01HT.BMP~
+COPY ~Keyaki/areas/KZCL01LM.BMP~  ~override/KZCL01LM.BMP~
+COPY ~Keyaki/areas/KZCL01SR.BMP~  ~override/KZCL01SR.BMP~
+COPY ~Keyaki/areas/KZCL02HT.BMP~  ~override/KZCL02HT.BMP~
+COPY ~Keyaki/areas/KZCL02LM.BMP~  ~override/KZCL02LM.BMP~
+COPY ~Keyaki/areas/KZCL02SR.BMP~  ~override/KZCL02SR.BMP~
+COPY ~Keyaki/areas/KZCL03HT.BMP~  ~override/KZCL03HT.BMP~
+COPY ~Keyaki/areas/KZCL03LM.BMP~  ~override/KZCL03LM.BMP~
+COPY ~Keyaki/areas/KZCL03SR.BMP~  ~override/KZCL03SR.BMP~
+COPY ~Keyaki/areas/KZCL04HT.BMP~  ~override/KZCL04HT.BMP~
+COPY ~Keyaki/areas/KZCL04LM.BMP~  ~override/KZCL04LM.BMP~
+COPY ~Keyaki/areas/KZCL04SR.BMP~  ~override/KZCL04SR.BMP~
+COPY ~Keyaki/areas/KZCL05HT.BMP~  ~override/KZCL05HT.BMP~
+COPY ~Keyaki/areas/KZCL05LM.BMP~  ~override/KZCL05LM.BMP~
+COPY ~Keyaki/areas/KZCL05SR.BMP~  ~override/KZCL05SR.BMP~
+COPY ~Keyaki/areas/KZCL06HT.BMP~  ~override/KZCL06HT.BMP~
+COPY ~Keyaki/areas/KZCL06LM.BMP~  ~override/KZCL06LM.BMP~
+COPY ~Keyaki/areas/KZCL06SR.BMP~  ~override/KZCL06SR.BMP~
+COPY ~Keyaki/areas/KZCL07HT.BMP~  ~override/KZCL07HT.BMP~
+COPY ~Keyaki/areas/KZCL07LM.BMP~  ~override/KZCL07LM.BMP~
+COPY ~Keyaki/areas/KZCL07SR.BMP~  ~override/KZCL07SR.BMP~
+
+ACTION_IF GAME_IS ~bg2ee eet~ THEN BEGIN
+
+COPY ~Keyaki/ee/KZCL01~  ~override~ 
+COPY ~Keyaki/ee/KZCL02~  ~override~ 
+COPY ~Keyaki/ee/KZCL03~  ~override~ 
+COPY ~Keyaki/ee/KZCL04~  ~override~ 
+COPY ~Keyaki/ee/KZCL05~  ~override~ 
+COPY ~Keyaki/ee/KZCL06~  ~override~ 
+COPY ~Keyaki/ee/KZCL07~  ~override~ 
+
+END ELSE BEGIN 
+
+COPY ~Keyaki/areas/KZCL01.MOS~  ~override/KZCL01.MOS~
+COPY ~Keyaki/areas/KZCL01.TIS~  ~override/KZCL01.TIS~
+COPY ~Keyaki/areas/KZCL02.MOS~  ~override/KZCL02.MOS~
+COPY ~Keyaki/areas/KZCL02.TIS~  ~override/KZCL02.TIS~
+COPY ~Keyaki/areas/KZCL03.MOS~  ~override/KZCL03.MOS~
+COPY ~Keyaki/areas/KZCL03.TIS~  ~override/KZCL03.TIS~
+COPY ~Keyaki/areas/KZCL04.MOS~  ~override/KZCL04.MOS~
+COPY ~Keyaki/areas/KZCL04.TIS~  ~override/KZCL04.TIS~
+COPY ~Keyaki/areas/KZCL05.MOS~  ~override/KZCL05.MOS~
+COPY ~Keyaki/areas/KZCL05.TIS~  ~override/KZCL05.TIS~
+COPY ~Keyaki/areas/KZCL06.MOS~  ~override/KZCL06.MOS~
+COPY ~Keyaki/areas/KZCL06.TIS~  ~override/KZCL06.TIS~
+COPY ~Keyaki/areas/KZCL07.MOS~  ~override/KZCL07.MOS~
+COPY ~Keyaki/areas/KZCL07.TIS~  ~override/KZCL07.TIS~
+
+END
+
+COPY_EXISTING ar0700.are override
+ LPF fj_are_structure 
+  INT_VAR
+  fj_type = 2    
+  fj_box_left = 3800
+  fj_box_top = 3348
+  fj_box_right = 4017
+  fj_box_bottom = 3504
+  fj_cursor_idx = 30   // door
+  fj_flags        = 512
+ //   fj_flags        = 4   
+ //   fj_flags        = 512  
+ //   fj_flags        = 516  
+  fj_vertex_0 = 3800 + (3447 << 16)
+  fj_vertex_1 = 3942 + (3348 << 16)
+  fj_vertex_2 = 4017 + (3398 << 16)
+  fj_vertex_3 = 3883 + (3504 << 16)
+ STR_VAR
+  fj_structure_type   = region
+  fj_name             = KZCL03  
+  fj_destination_area = KZCL03 
+  fj_destination_name = Entry  
+ END
+ LPF fj_are_structure INT_VAR
+  fj_loc_x = 3831
+  fj_loc_y = 3381
+  fj_orientation = 6 
+ STR_VAR
+  fj_structure_type = entrance
+  fj_name = KZCL03
+ END
+
+
+COPY ~Keyaki/bams~  ~override~
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+
+COPY ~Keyaki/ee/KZBZDES.BAM~  ~override/KZBZDES.BAM~
+COPY ~Keyaki/ee/KZDGDES.BAM~  ~override/KZDGDES.BAM~
+COPY ~Keyaki/ee/KZXCDES.BAM~  ~override/KZXCDES.BAM~
+COPY ~Keyaki/ee/KZFFDES.BAM~  ~override/KZFFDES.BAM~
+COPY ~Keyaki/ee/KZAKDES.BAM~  ~override/KZAKDES.BAM~
+COPY ~Keyaki/ee/KZHFDES.BAM~  ~override/KZHFDES.BAM~
+COPY ~Keyaki/ee/KZMHDES.BAM~  ~override/KZMHDES.BAM~
+COPY ~Keyaki/ee/KZSPDES.BAM~  ~override/KZSPDES.BAM~
+COPY ~Keyaki/ee/KZJJICO.BAM~  ~override/KZJJICO.BAM~
+COPY ~Keyaki/ee/KZBYDES.BAM~  ~override/KZBYDES.BAM~
+COPY ~Keyaki/ee/KZXPDES.BAM~  ~override/KZXPDES.BAM~
+
+END
+
+
+ACTION_IF GAME_IS ~SOA TOB BGT~ THEN BEGIN
+
+COPY ~Keyaki/bmp/MPAL256.bmp~   ~override~
+COPY ~Keyaki/bmp/MPALETTE.bmp~  ~override~
+COPY ~Keyaki/bmp/RANGES12.bmp~  ~override~
+
+END
+
+
+ACTION_IF GAME_IS ~bg2ee eet~ THEN BEGIN
+  COPY ~Keyaki/ee/KZHTXT.mos~  ~override~
+END ELSE BEGIN
+  COPY ~Keyaki/textscreen/KZHTXT.mos~     ~override~
+END
+
+COPY ~Keyaki/textscreen/KZHTXT.2da~ ~override~
+    REPLACE ~1001~ @100
+
+
+ACTION_IF GAME_IS ~SOA TOB BGT~ THEN BEGIN
+LOAD_TRA ~Keyaki/translations/%LANGUAGE%/items.tra~
+INCLUDE ~%MOD_FOLDER%/lib/items.tpa~
+END
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+LOAD_TRA ~Keyaki/translations/%LANGUAGE%/items_ee.tra~
+INCLUDE ~%MOD_FOLDER%/lib/items_ee.tpa~
+END
+
+
+BEGIN @20001 DESIGNATED 1
+SUBCOMPONENT @20000
+REQUIRE_PREDICATE FILE_EXISTS ~override/kzdscre.cre~ @20003
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+
+COPY ~Keyaki/portraits/enhanced/anime~ ~override~
+
+END ELSE BEGIN 
+
+COPY ~Keyaki/portraits/vanilla/anime~  ~override~
+
+END
+
+BEGIN @20002 DESIGNATED 2
+SUBCOMPONENT @20000
+REQUIRE_PREDICATE FILE_EXISTS ~override/kzdscre.cre~ @20003
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+
+COPY ~Keyaki/portraits/enhanced/paint~ ~override~
+
+END ELSE BEGIN 
+
+COPY ~Keyaki/portraits/vanilla/paint~  ~override~
+
+END

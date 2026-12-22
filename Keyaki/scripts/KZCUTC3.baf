@@ -1,0 +1,15 @@
+IF
+True()
+THEN
+RESPONSE #100
+CutSceneId(Player1)
+MoveViewPoint([645.580],INSTANT)
+Wait(2)
+ActionOverride("kzshzhe",DestroySelf())
+Wait(1)
+CreateVisualEffect("spstrenh",[645.580]) 
+Wait(2)
+CreateCreature("kzshzhe",[645.580],0)
+Wait(1)
+ActionOverride("kzshzhe",StartDialogueNoSet(Player1))
+END

@@ -1,0 +1,25 @@
+IF
+Exists(Player1)
+Global("kzbancpExist","KZCL05",0)
+THEN
+RESPONSE #100
+SetGlobal("kzbancpExist","KZCL05",1)
+CreateCreature("kztycre",[632.832],10)
+CreateCreature("kzt2cre",[790.688],2)
+CreateCreature("kzt3cre",[573.685],14)
+TriggerActivation("Tokz07",FALSE)
+TriggerActivation("Info07",TRUE)
+Explore()
+END
+
+
+IF
+Exists(Player1)
+Global("kzpingshou","GLOBAL",22)
+THEN
+RESPONSE #100
+TriggerActivation("Tokz07",TRUE)
+TriggerActivation("Info07",FALSE)
+SetGlobal("kzpingshou","GLOBAL",23)
+Explore()
+END

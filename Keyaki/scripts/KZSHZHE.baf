@@ -1,0 +1,10 @@
+IF
+Global("kzshizhe","KZCL07",0)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("kzshizhe","KZCL07",1)
+StartDialogueNoSet(Player1)
+Continue()
+END
+

@@ -1,0 +1,41 @@
+IF
+Exists(Player1)
+Global("kzpingshouExist","AR0500",0)
+Global("kzpingshou","GLOBAL",1)
+THEN
+RESPONSE #100
+SetGlobal("kzpingshouExist","AR0500",1)
+CreateCreature("kzpscre",[2438.2070],13)
+Continue()
+END
+
+
+IF
+Exists(Player1)
+Global("kzanuodeExist","AR0500",0)
+Global("kzstudents","Global",4)
+THEN
+RESPONSE #100
+SetGlobal("kzanuodeExist","AR0500",1)
+CreateCreature("kzyscre",[700.3700],6)
+Continue()
+END
+
+
+IF
+Global("kzanuodeExist","AR0500",1)
+PartyHasItem("kzfanfu")
+THEN
+RESPONSE #100
+SetGlobal("kzanuodeExist","AR0500",2)
+SetGlobal("kzstudents","GLOBAL",5)
+SetGlobal("kzpingshou","GLOBAL",5)
+SetGlobal("kzjianjing","GLOBAL",5)
+SetGlobal("kzlizuo","GLOBAL",5)
+SetGlobal("kzlijia","GLOBAL",5)
+SetGlobal("kzshouwu","GLOBAL",5)
+SetGlobal("kzshiti","GLOBAL",3)
+AddJournalEntry(@10020,QUEST)	
+Continue()
+END
+

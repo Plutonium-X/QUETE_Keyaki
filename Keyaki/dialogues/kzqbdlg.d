@@ -1,0 +1,157 @@
+BEGIN KZQBDLG
+
+CHAIN IF~Global("kzqiaobuExist","KZCL03",2)~THEN KZQBDLG QB0
+	@0
+	=@1
+	END
+	IF ~~ THEN REPLY @2 GOTO QB1	
+	IF ~~ THEN REPLY @3 GOTO QB1	
+	IF ~~ THEN REPLY @4 GOTO QB1
+
+CHAIN KZQBDLG QB1
+	@5
+	END
+	IF ~~ THEN REPLY @6 GOTO QB2.1		
+	IF ~~ THEN REPLY @7 GOTO QB2.2
+
+CHAIN KZQBDLG QB2.1
+	@8
+	=@9
+	END
+	IF ~~ THEN REPLY @10 GOTO QB3	
+	IF ~~ THEN REPLY @11 GOTO QB3		
+	
+CHAIN KZQBDLG QB2.2
+	@12
+	=@9
+	END
+	IF ~~ THEN REPLY @10 GOTO QB3	
+	IF ~~ THEN REPLY @11 GOTO QB3		
+	
+CHAIN KZQBDLG QB3
+	@13
+	=@14
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("kzqiaobuExist","KZCL03",3)
+	MoveToPointNoInterrupt([910.750])
+	DestroySelf()~
+EXIT
+
+CHAIN IF~Global("kzshenqi","GLOBAL",13)~THEN KZQBDLG QB4
+	@15
+	END 	
+	IF ~~ THEN REPLY @16 GOTO QB5
+	
+CHAIN KZQBDLG QB5
+	@17
+	END
+	IF ~~ THEN REPLY @18 GOTO QB6	
+	
+CHAIN KZQBDLG QB6	
+	@19
+	=@32
+	=@20
+	END
+	IF ~~ THEN REPLY @21 GOTO QB7	
+	IF ~~ THEN REPLY @33 GOTO QB7.1	
+	
+CHAIN KZQBDLG QB7
+	@22
+	=@23
+	=@24
+	=@25
+	END
+	IF ~~ THEN REPLY @26 GOTO QB8
+	IF ~~ THEN REPLY @27 GOTO QB8	
+	IF ~~ THEN REPLY @28 GOTO QB8	
+	IF ~~ THEN REPLY @29 GOTO QB8		
+	
+CHAIN KZQBDLG QB7.1
+	@34
+	=@23
+	=@24
+	=@25
+	END
+	IF ~~ THEN REPLY @26 GOTO QB8
+	IF ~~ THEN REPLY @27 GOTO QB8	
+	IF ~~ THEN REPLY @28 GOTO QB8	
+	IF ~~ THEN REPLY @29 GOTO QB8	
+	
+CHAIN KZQBDLG QB8
+	@30
+	=@31
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("kzshenqi","GLOBAL",14)
+	TriggerActivation("Tokz05",FALSE)
+	ClearAllActions()
+	StartCutSceneMode()
+	StartCutScene("KZCUTJ6")~
+EXIT
+
+
+BEGIN KZSHZHE
+
+CHAIN IF~Global("kzshizhe","KZCL07",1)~THEN KZSHZHE SZ0
+	@35
+	=@36
+	=@37
+	END
+	IF ~~ THEN REPLY @38 GOTO SZ1
+	IF ~~ THEN REPLY @39 GOTO SZ1
+
+CHAIN KZSHZHE SZ1
+	@40
+	=@41
+	END
+	IF ~~ THEN REPLY @42 GOTO SZ2
+
+CHAIN KZSHZHE SZ2
+	@43
+	=@44
+	END
+	IF ~~ THEN REPLY @45 GOTO SZ3
+
+CHAIN KZSHZHE SZ3
+	@46
+	=@47
+	END
+	IF ~~ THEN REPLY @48 GOTO SZ4
+	IF ~~ THEN REPLY @49 GOTO SZ4
+
+CHAIN KZSHZHE SZ4	
+	@50
+	=@53
+	=@51
+	=@52
+	END
+	IF ~~ THEN 
+	DO ~ChangeEnemyAlly("kzshzhe",ENEMY)
+		SetGlobal("kzshizhe","KZCL07",2)
+		ApplySpell("kzshzhe",WIZARD_SPELL_TURNING)
+		ApplySpell("kzshzhe",WIZARD_IMPROVED_MANTLE)~
+EXIT
+
+
+CHAIN IF~Global("kzshizhe","KZCL07",4)~THEN KZSHZHE SZ5
+	@54
+	=@55
+	END
+	IF ~~ THEN REPLY @56 GOTO SZ6	
+
+CHAIN KZSHZHE SZ6
+	@57
+	=@58
+	=@59
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("kzshizhe","KZCL07",7)
+	SetGlobal("kzshenqi","GLOBAL",17)
+	CreateVisualEffect("spspev",[645.580]) 
+	DestroySelf()
+	AddJournalEntry(@10040,QUEST)
+	TriggerActivation("Tokz05",TRUE)~
+EXIT
+	
+	

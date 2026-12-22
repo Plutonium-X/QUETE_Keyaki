@@ -1,0 +1,23 @@
+IF
+Clicked([0])
+Global("kzzhengque","kzcl07",1)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@138)
+ScreenShake([645.580],10)
+Wait(2)
+CreateVisualEffect("spspev",[645.580])   
+Wait(1)
+CreateCreature("kzshzhe",[645.580],0)
+SetGlobal("kzzhengque","kzcl07",2)
+END
+
+
+IF
+Clicked([0])
+Global("kzzhengque","kzcl07",2)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@213)
+SetGlobal("kzzhengque","kzcl07",3)
+END

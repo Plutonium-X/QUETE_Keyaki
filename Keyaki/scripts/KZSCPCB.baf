@@ -1,0 +1,17 @@
+IF
+Global("kzchangbin","GLOBAL",2)
+THEN
+RESPONSE #100
+SetGlobal("kzchangbin","GLOBAL",3)
+StartDialogueNoSet(Player1)
+END
+
+
+IF
+Global("kzchangbin","GLOBAL",9)
+Global("kzxueshExist","kzcl01",1)
+THEN
+RESPONSE #100
+SetGlobal("kzxueshExist","kzcl01",2)
+StartDialogueNoSet(Player1)
+END

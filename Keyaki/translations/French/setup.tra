@@ -1,0 +1,324 @@
+@0    =~Académie Keyaki~
+@1    =~Daigro~
+@2    =~Yulina~
+@3    =~Scarlett~
+@4    =~Rika~
+@5    =~Risa~
+@6    =~Monia~
+@7    =~Sire McVeil~
+@8    =~Corps de Daigro~
+@9    =~Concierge~
+@10   =~Docteur Arnold~
+@11   =~Véritable forme d'Arnold~
+@12   =~Dame inconnue~
+@13   =~Nilu~
+@14   =~Kazaki~
+@15   =~Essence de feu~
+@16   =~Directeur de l'académie~
+@17   =~Directeur transformé~
+@18   =~Être de glace cristallisée~
+@19   =~Expérimentateur~
+@20   =~Garçon de l'académie~
+@21   =~Fille de l'académie~
+@22   =~Madame Daigro~
+@23   =~Être partiellement transformé~
+@24   =~Demeure orientale~
+@25   =~Banshee du miroir~
+@26   =~Adepte de l'immortalité~
+
+@20000   =~Installer les portraits des personnages~
+@20001   =~Portraits photographiques des personnages principaux~
+@20002   =~Portraits dessinés des personnages secondaires~
+@20003   =~Le composant principal doit être installé.~
+
+
+@100  =~Après une série d'événements étranges et complexes, les mystères de cette académie semblent enfin élucidés. Vous devez maintenant pénétrer dans un autre lieu inconnu pour affronter celui qui tire véritablement les ficelles dans l'ombre. Après une téléportation brutale, une atmosphère silencieuse, humide et obscure vous enveloppe. Par instants, vous entendez un bruit semblable au mouvement des marées. Un frisson glacé vous parcourt lorsque vous découvrez que quelqu'un attend déjà votre arrivée.~ [dsost7]
+@101  =~Une étiquette est collée sur cette bibliothèque. On peut y lire : « Bibliothèque de mademoiselle Scarlett ». Le mot « mademoiselle » a manifestement été ajouté par la suite.~
+@102  =~Une étiquette est collée sur cette bibliothèque. On peut y lire : « La bibliothèque de Rika ». Une adorable petite poupée a été dessinée à côté.~
+@103  =~Une étiquette est collée sur cette bibliothèque. On peut y lire : « Bibliothèque de Yulina ». L'écriture est particulièrement nette et soignée.~
+@104  =~Une étiquette est collée sur cette bibliothèque. On peut y lire : « Nilu de Keyaki ». L'inscription semble avoir été effacée et n'est plus très lisible.~
+@105  =~Une étiquette est collée sur cette bibliothèque. On peut y lire : « Monia ». Quelqu'un d'autre a ajouté à côté : « Une fille qui a beaucoup trop l'esprit de compétition. »~
+@106  =~Une étiquette est collée sur cette bibliothèque. On peut y lire : « Risa ». En dessous, une petite inscription indique : « Qui a eu cette idée ? Quelle barbe. »~
+@107  =~Vous ne vous attendiez pas à ce qu'une construction aussi raffinée soit dissimulée sous la mer. Vous remarquez différents objets couverts de motifs usés, qui semblent cacher quelque chose...~
+@108  =~D'accord, d'accord.~  [DSSOUND1]
+@109  =~Pervers ! Per... vers ?~  [DSSOUND2]
+@110  =~Je vais trouver le coupable !~  [PSSOUND1]
+@111  =~Je vous prie de dire la vérité.~  [PSSOUND2]
+@112  =~Le panneau de commande de cette machine est couvert de boutons. Vous avez la conviction qu'il vaut mieux ne pas les manipuler au hasard.~
+@113  =~De nombreuses sphères équipent cette machine complexe. Elles produisent un son étrange en tournant.~
+@114  =~Enchantée de faire votre connaissance !~  [JJSOUND1]
+@115  =~Je suis désolée, euh...~  [JJSOUND2]
+@116  =~Au charbon de bois... des grillades !~  [JJSOUND3]
+@117  =~Merci beaucoup.~  [PSSOUND3]
+@118  =~Le nain qui tenait la forge est mort. Vous trouvez au passage du charbon de bois dans le foyer voisin.~
+@119  =~On dirait que quelqu'un va monter. Que tout le monde se prépare !~
+@120  =~C'est Rika, sur les lieux !~  [LJSOUND1]
+@121  =~C'est promis, hein !~  [LJSOUND2]
+@122  =~Les cadavres et les repas !~  [LJSOUND3]
+@123  =~Une petite pierre tombale se dresse au milieu de ce splendide massif de fleurs. On peut y lire : « Daigro, un homme digne de mémoire. »~
+@124  =~Vous avez réussi à manœuvrer ce dispositif. Un bruit assourdissant retentit dans la pièce : vous êtes sur le point d'être ramené à votre point de départ.~
+@125  =~Alors, qu'en dites-vous ?~  [DSSOUND3]
+@126  =~J'arrive tout de suite.~  [LZSOUND1]
+@127  =~Je l'ai vu, vraiment.~  [LZSOUND2]
+@128  =~Tu es vraiment bruyant !~  [LZSOUND3]
+@129  =~Je... Je suis tellement fatiguée... (Elle halète.) ... Pourquoi... suis-je si fatiguée... ?~
+@130  =~Qu'est-ce qu'on va faire ?~  [SWSOUND1]
+@131  =~Je n'ai rien fait, n'est-ce pas ?~  [SWSOUND2]
+@132  =~Je n'en ai donc jamais entendu parler.~  [SWSOUND3]
+@133  =~Préparez-vous à mourir !~
+@134  =~Non ! N'approchez pas !~
+@135  =~Hum, laissons tomber ! Ce sera tout pour aujourd'hui, mais souvenez-vous-en !~
+@136  =~Lorsque vous pénétrez de nouveau dans l'académie, vous ne voyez âme qui vive. Tandis que vous vous interrogez, des cris retentissent à l'étage.~
+@138  =~Vous tournez cet objet dans une autre direction et la pièce se met à trembler violemment. Vous avez trouvé le bon mécanisme.~
+@139  =~Hé, qu'est-ce qui lui est arrivé, à celui-là ?~
+@140  =~Il semble avoir une blessure très profonde !~
+@141  =~Ha, il est probablement déjà mort.~
+@142  =~Il faudrait au moins en avoir confirmation, non ?~
+@143  =~C'est un cadavre ! C'est la première fois que Rika en voit un. Que c'est intéressant !~
+@144  =~Ce massif de fleurs pousse à l'intérieur du bâtiment et semble recevoir d'excellents soins. Le parfum qu'il dégage apaise agréablement l'esprit.~
+@145  =~De nombreuses statues sont alignées ici. Certaines sont intactes, d'autres sont brisées. Vous ignorez ce que cela signifie.~
+@146  =~Cette pauvre balayeuse !~  [QBSOUND1]
+@147  =~Moi, ça m'est égal.~  [QBSOUND2]
+@148  =~Mais avez-vous pensé aux sentiments de la balayeuse ?~  [QBSOUND3]
+@149  =~Oui, c'est vous qui méritez de mourir !~
+@150  =~Ce miroir continue de luire d'une lueur terrifiante. Vous pensez qu'il serait préférable de ne plus y toucher.~
+@151  =~Un étrange dispositif se trouve au milieu de la pièce. Après examen, vous constatez qu'il n'a pas été activé.~
+@152  =~Vous avez, vous, un charme plein de maturité.~  [WFSOUND1]
+@153  =~Vous avez, vous, un charme tout particulier.~  [WFSOUND2]
+@154  =~Je suis, figurez-vous, l'épouse de Daigro.~  [WFSOUND3]
+@155  =~C'est bien l'Académie Keyaki, ici, si je ne me trompe pas ?~
+@156  =~(À voix basse.) Hé, pourquoi faut-il qu'une inconnue débarque justement maintenant ?!~
+@157  =~(À voix basse.) Comment veux-tu que je le sache ? Ne me dis pas que c'est la mère de l'une d'entre vous. Quelle barbe.~
+@158  =~(À voix basse.) Ça m'étonnerait. Rika ne se souvient pas du tout de cette personne et ne la connaît absolument pas.~
+@159  =~(À voix basse.) Une nouvelle professeure, peut-être ? Quoi qu'il en soit, Yulina, nous voilà dans de beaux draps !~
+@160  =~Bonjour ! Vous êtes bien à l'Académie Keyaki. Nous en sommes toutes élèves. Puis-je vous demander qui vous êtes... ?~
+@161  =~Qui a dit que vous péririez au fond de la mer ?~
+@162  =~Contemplez de vos propres yeux mon grand projet !~
+@163  =~Vous avez donc trouvé cet endroit ! Vous êtes encore plus puissant que je ne l'imaginais !~
+@164  =~Puissiez-vous revenir sans encombre avec ces enfants.~
+@165  =~Descends immédiatement ! Tu te caches là-haut, n'est-ce pas ?~
+@166  =~Tu crois que je ne te trouverai pas parce que tu te caches ? Je peux même sentir ton odeur !~
+@167  =~Sors de là immédiatement, ou je vais vraiment me fâcher !~
+@168  =~Ah ha ha ha ha !~  [CBSOUND1]
+@169  =~C'est moi. C'est moi qui l'ai tué.~  [CBSOUND2]
+@170  =~Je plaisante ! Je vous ai bien eues !~  [CBSOUND3]
+@171  =~Malgré sa décoration raffinée, ce lit dégage une impression de froideur.~
+@172  =~Une silhouette humanoïde semble se dessiner dans cet étrange miroir.~
+@173  =~C'est le moment pour moi d'intervenir.~  [SQSOUND1]
+@174  =~L'occasion est rare, vous devez étudier avec sérieux.~  [SQSOUND2]
+@175  =~Je n'ai rien à vous dire.~  [SQSOUND3]
+@176  =~C'est cela ! Détruisez-le vite !~
+@177  =~Vous... Je vous prie d'être prudent.~
+@178  =~Madame Kazaki, quittez vite les lieux.~
+@179  =~C'est une information importante...~  [XZSOUND1]
+@180  =~... Alors pourriez-vous me la rendre ?~  [XZSOUND2]
+@181  =~Nous sommes tous... tous des adultes.~  [XZSOUND3]
+@182  =~Les filles, pourquoi faites-vous tant de bruit ?~
+@183  =~Remettez-moi cette « liste » sur-le-champ !~
+@184  =~Nilu !!~
+@185  =~Salaud ! Qu'est-ce que tu veux faire ?!~
+@186  =~Bande de misérables ! N'oubliez pas ce qui va suivre !~
+@187  =~Aaah !!~
+@188  =~Nilu, tiens bon, je viens à ton secours !~
+@189  =~Eh bien, adieu.~
+@190  =~Quant à toi, incapable, reste ici et débarrasse-moi d'eux !~						   
+@191  =~Vous... Pourquoi êtes-vous donc tous réunis ici ?~
+@192  =~Il y a certaines choses... que nous aimerions vous demander.~
+@193  =~Un instant... Rika !~
+@194  =~Quoi ? Auriez-vous encore quelque chose à dire ?~
+@195  =~Ah, quelle chance ! Vous voilà tous réunis ici, quelle rare occasion !~
+@196  =~Si l'on pouvait encore y joindre le cadavre de Daigro, ce serait mieux, n'est-ce pas ?~
+@197  =~C'est vous ?! Seriez-vous donc l'instigateur de tout cela ?~
+@198  =~... Vous connaissez donc tous déjà le « projet » ?~
+@199  =~C'est aussi bien. Allez donc retrouver Daigro en enfer !~
+@200  =~Madame Kazaki... Attention !~
+@201  =~Scarlett ! Comme prévu !~
+@202  =~Cette fois, c'est à moi de protéger tout le monde !~
+@203  =~Monia, c'est le moment !~
+@204  =~Hum, découvrez donc de quoi les femmes sont capables !~
+@205  =~Que... que voulez-vous faire ?~
+@206  =~Nilu, attention !~
+@207  =~Que... Que se passe-t-il donc ?~
+@208  =~Que personne ne bouge !~
+@209  =~Vous connaissez déjà le « projet », mais vous ne cherchez même pas à en savoir davantage...~
+@210  =~Les élèves d'aujourd'hui abandonnent vraiment leurs entreprises en cours de route !~
+@211  =~Que cherchez-vous à faire au juste ?~
+@212  =~Dites adieu à ces gens !~
+@213  =~Cet objet a déjà été tourné. Vous ne pouvez plus rien en faire.~
+@214  =~Vous ne pouvez pas atteindre ce levier. On dirait qu'il a été délibérément protégé pour empêcher quiconque de s'en approcher.~
+@215  =~Dans ce miroir parcouru d'éclairs, on distingue comme une silhouette humaine. Il vous semble y apercevoir une femme.~
+@216  =~Lorsque vous ramassez le parchemin, un éclair illumine la pièce et le levier central se met en mouvement sous vos yeux.~
+@217  =~Le dispositif central a été activé. Peut-être permet-il de s'échapper d'ici. Vous devriez essayer.~
+@218  =~Le levier a basculé de l'autre côté. Un mécanisme a manifestement été activé quelque part.~
+@219  =~Vous tentez d'emprunter ce passage, mais une force puissante vous repousse violemment. Vous devez trouver un moyen de désactiver le champ de force.~
+@220  =~Vous tournez cet objet dans une autre direction et un froid glacial se répand soudain dans tout votre corps. Ce n'est pas le bon mécanisme.~
+
+
+@10000 =~Les élèves absentes
+
+J'ai découvert sur la Promenade de Waukyne un lieu nommé Académie Keyaki, où j'ai rencontré un professeur bien grossier. Ses élèves ne sont pas venues en cours. J'ai décidé de lui venir en aide, car il est disposé à me verser 5 000 pièces d'or pour cela.~
+
+@10001 =~Les élèves absentes
+
+Le professeur de l'Académie Keyaki m'a révélé que l'une de ses élèves, Yulina, se trouverait peut-être dans le quartier du Pont. Je devrais y tenter ma chance.~
+
+@10002 =~Les élèves absentes
+
+J'ai rencontré Yulina dans le quartier du Pont. Sous son apparence fragile se cache un tempérament résolu. Je me suis trouvé à court de moyens face à elle, au point d'oublier de lui demander où se trouvaient les autres élèves.~
+
+@10003 =~Les élèves absentes
+
+Yulina m'a renseigné sur les autres élèves. Scarlett se trouve peut-être dans les Bidonvilles, Rika devrait être près du cirque sur la Promenade de Waukyne, Risa pourrait se trouver quelque part dans le quartier des Docks... Quant à Monia, elle préfère les lieux élégants... Peut-être le quartier du Gouvernement ?~
+
+@10004 =~Scarlett de l'académie
+
+J'ai rencontré Scarlett dans les Bidonvilles. Elle est ravissante et fort bien éduquée, mais passe son temps à se faire des reproches. Quoi qu'il en soit, le cheval qui l'inquiète a besoin de coriandre pour se calmer. Je dois trouver une solution.~
+
+@10005 =~Scarlett de l'académie
+
+J'ai acheté à la Couronne de Cuivre la coriandre dont Scarlett a besoin. Il ne me reste plus qu'à lui apporter ces ingrédients à la saveur étrange.~
+
+@10006 =~Scarlett de l'académie
+
+J'ai rapporté à Scarlett la coriandre qu'elle désirait. Le cheval qui l'inquiétait s'est calmé et elle a décidé de reprendre le chemin de l'académie.~
+
+@10007 =~Rika de l'académie
+
+J'ai rencontré Rika sur la Promenade de Waukyne. Elle est d'une innocence désarmante et possède une manière de parler et de penser bien particulière. Elle se souvient qu'elle doit retourner à l'académie, mais son amie « Aoko » a disparu. Je dois d'abord régler ce problème pour elle.~
+
+@10008 =~Rika de l'académie
+
+Rika m'a dit s'être arrêtée devant l'étal du marchand d'objets d'art de la Promenade de Waukyne. Cet individu doit certainement savoir quelque chose et ferait mieux de me dire la vérité.~
+
+@10009 =~Rika de l'académie
+
+J'ai rendu à Rika la poupée que j'avais retrouvée. Elle est enfin prête à retourner à l'académie. Malgré toutes les personnes de toutes sortes que j'ai rencontrées durant mes aventures, Rika m'aura fait vivre une expérience pour le moins singulière.~
+
+@10010 =~Risa de l'académie
+
+J'ai trouvé Risa dans le temple d'Oghma, dans le quartier des Docks. Son caractère est aussi froid que son apparence. Elle a promis de retourner à l'académie, mais ne semble nullement pressée de partir. Il faut que je trouve un moyen de la convaincre.~
+
+@10011 =~Risa de l'académie
+
+Risa m'a enfin dit qu'elle était venue au temple d'Oghma pour acquérir des connaissances sur le sort de Restauration. Ce sort divin n'est pas rare parmi les aventuriers. Mais comment puis-je l'aider ?~
+
+@10012 =~Risa de l'académie
+
+J'ai personnellement lancé un sort de Restauration devant Risa. Elle semble en avoir saisi les rudiments et a donc quitté le temple d'Oghma pour retourner à l'académie. J'ignore cependant toujours pourquoi elle souhaitait l'apprendre.~
+
+@10013 =~Monia de l'académie
+
+J'ai trouvé Monia dans le quartier du Gouvernement. Son caractère autoritaire n'a rien à envier à celui des personnes que j'ai rencontrées par le passé, mais il faut reconnaître qu'elle possède un charme très féminin. Reste à savoir comment la persuader de rentrer.~
+
+@10014 =~Monia de l'académie
+
+Après un incident de harcèlement plus ou moins grave, j'ai finalement convaincu Monia de retourner à l'académie. Quoi qu'il en soit, les nobles d'Amn manquent décidément de savoir-vivre.~
+
+@10015 =~Les élèves absentes
+
+Après de nombreux allers-retours et beaucoup de discussions, j'ai finalement persuadé toutes les élèves de retourner à leur académie. Cette aventure m'a une nouvelle fois fait rencontrer toutes sortes de personnes. J'espère simplement qu'elles arriveront toutes à bon port.~
+
+@10016 =~Retour à l'académie
+
+J'ai mené à bien la mission de Daigro. Il est temps de retourner réclamer ma récompense et de m'assurer au passage que tout va bien pour les élèves. Quoi qu'il en soit, j'espère recevoir mon argent sans problème.~
+
+@10017 =~Retour à l'académie
+
+Je suis de retour à l'académie, mais la suite ne s'est pas déroulée sans encombre. Je n'ai pas reçu mon argent, ce à quoi je pouvais m'attendre. En revanche, je ne m'attendais pas à trouver Daigro mort ni à me retrouver mêlé à cette affaire. Quelle merveille !~
+
+@10018 =~Retour à l'académie
+
+Daigro est mort, c'est désormais un fait irrévocable. Mon examen a toutefois révélé de nouveaux éléments suspects concernant sa mort. Je devrais peut-être continuer à aider ces enfants qui se retrouvent dans les ennuis, pour elles comme pour moi.~
+
+@10019 =~Conservation du corps
+
+Yulina veut découvrir qui a tué Daigro. Mais la priorité actuelle est de s'occuper immédiatement de son corps. Yulina souhaite que je retourne dans le quartier du Pont pour y trouver un médecin possédant un produit de conservation.~
+
+@10020 =~Conservation du corps
+
+J'ai trouvé le « médecin » du quartier du Pont et obtenu le produit de conservation. J'ai toutefois dû le tuer, car c'était en réalité un cornugon qui avait une passion pour la collection de cadavres. Je me demande quelles autres histoires étranges m'attendent encore dans cette ville.~
+
+@10021 =~Conservation du corps
+
+À mon retour à l'académie avec le produit de conservation, j'ai rencontré l'épouse de Daigro. S'ensuivit toute une série d'événements : elle soupçonnait Daigro d'infidélité et semble avoir décidé de mettre fin à leur relation. Quoi qu'il en soit, je dois maintenant m'occuper du corps.~
+
+@10022 =~Conservation du corps
+
+Malgré l'incident avec l'épouse de Daigro, le produit de conservation a finalement été appliqué sur son corps. Mais un nouvel élément est apparu : la doublure de ses vêtements semble dissimuler quelque chose...~
+
+@10023 =~La mystérieuse jeune fille et la lettre
+
+Une autre élève de l'académie est apparue. Cette mystérieuse jeune fille, Nilu, semble avoir observé les lieux en secret depuis la mort de Daigro. Elle m'a révélé qu'il portait une lettre importante qu'il me faut récupérer.~
+
+@10024 =~La mystérieuse jeune fille et la lettre
+
+J'ai récupéré la lettre de Daigro, mais je ne comprends pas ce qui y figure. Il est néanmoins évident qu'un complot se dessine. Je devrais peut-être la montrer à Yulina.~
+
+@10025 =~La mystérieuse jeune fille et la lettre
+
+Yulina semble avoir trouvé un moyen de traiter la lettre, mais elle a besoin de charbon de bois. Selon Rika, je pourrais en trouver chez un marchand d'équipements, juste au-dessus du marchand de légumes. Je devrais y tenter ma chance.~
+
+@10026 =~La mystérieuse jeune fille et la lettre
+
+Après avoir dû me donner bien du mal, j'ai enfin obtenu suffisamment de charbon de bois dans la boutique de ce nain. Il est temps de le remettre à Yulina.~
+
+@10027 =~La mystérieuse jeune fille et la lettre
+
+J'ai remis le charbon de bois à Yulina. Mais au moment où elle s'apprêtait à traiter la lettre, la mystérieuse Nilu a de nouveau fait son apparition.~
+
+@10028 =~La vérité sur l'académie se précise
+
+Après un violent conflit avec le directeur de l'académie, Nilu est enfin parvenue à exprimer ses sentiments à Risa. Toutes deux semblent avoir trouvé le bonheur. Yulina affirme également avoir enfin découvert la vérité. L'histoire de cette académie semble toucher à sa fin.~
+
+@10029 =~La vérité sur l'académie se précise
+
+Pour révéler la vérité au grand jour, Yulina pense avoir encore besoin d'une dernière preuve : la « demande de congé » que possède Kazaki. Elle me demande de la récupérer, ce qui ne sera pas une mince affaire.~
+
+@10030 =~La vérité sur l'académie se précise
+
+J'ai obtenu de Kazaki la demande de congé de Daigro par des moyens « légitimes », puis l'ai remise à Yulina. Nous voilà encore un peu plus près de la vérité.~
+
+@10031 =~La vérité sur l'académie se précise
+
+Yulina craint que la situation ne devienne incontrôlable. Scarlett et Monia ont décidé de l'aider ensemble. Quant à moi, je dois leur procurer des parchemins de Poing serré de Bigby et de Déviation de sorts. Je devrais peut-être me renseigner au Marché de l'Aventurier.~
+
+@10032 =~La vérité sur l'académie se précise
+
+J'ai enfin remis à Yulina les parchemins de Poing serré de Bigby et de Déviation de sorts dont elle avait besoin. Tout est désormais en place. Il ne reste plus qu'à attendre le dénouement.~
+
+@10033 =~Qui a tué Daigro ?
+
+La mort de Daigro a soulevé bien des questions. Qui l'a tué et quel complot se cache derrière tout cela ? La vérité est sur le point d'éclater.~
+
+@10034 =~Qui a tué Daigro ?
+
+En réalité, pour s'opposer aux noirs desseins de l'académie, Daigro s'est donné la mort avant que sa maladie ne l'emporte, avec l'aide de Rika. Le véritable instigateur n'était pas le directeur, mais le concierge. Toutes les élèves ont été enlevées. Il faut trouver un moyen de les secourir.~
+
+@10035 =~Qui a tué Daigro ?
+
+J'ai atteint le repaire de l'Expérimentateur et l'ai tué. Mais cette installation située sous la mer, au large de la Côte des Épées, a bien failli devenir notre tombeau. Heureusement, l'épouse de Daigro est apparue à temps et a sauvé les élèves.~
+
+@10036 =~Échapper aux profondeurs
+
+Je dois maintenant trouver par mes propres moyens une issue à cette prison sous-marine. Je devrais explorer les lieux et mener quelques recherches. Mon voyage ne s'achèvera certainement pas ici.~
+
+@10037 =~Le mouchoir perdu
+
+Rika a de nouveau perdu quelque chose, cette fois le mouchoir qu'elle portait sur elle. J'ai promis de me renseigner auprès des occupants de l'académie et de voir ce que je pourrais découvrir.~
+
+@10038 =~Le mouchoir perdu
+
+Madame Kazaki accepte d'offrir son propre mouchoir à Rika. Espérons que celle-ci ne perdra plus rien cette fois.~
+
+@10039 =~Échapper aux profondeurs
+
+Après avoir trouvé un étrange miroir et tué la créature qui s'y trouvait, j'ai obtenu un manuscrit tout froissé. Mon intuition me dit que le passé de l'Expérimentateur n'est peut-être pas aussi simple qu'il y paraît.~
+
+@10040 =~Échapper aux profondeurs
+
+J'ai rencontré un prêtre de Velsharoon dans la salle intérieure. Je n'ai pas pu détruire définitivement ce mort-vivant, mais il a au moins activé le dispositif permettant de quitter les lieux.~
+
+@10041 =~Échapper aux profondeurs
+
+J'ai réussi à regagner l'Académie Keyaki. Cette aventure comme ma rencontre avec les élèves resteront gravées dans ma mémoire. Peut-être devrais-je revenir leur rendre visite de temps en temps.~
+

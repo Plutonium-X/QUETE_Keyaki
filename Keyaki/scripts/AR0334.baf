@@ -1,0 +1,36 @@
+IF
+  Global("kzCromwell","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("kzCromwell","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("kzkuang",2)
+    TakePartyItemNum("kzjujia",1)
+    DestroyItem("kzkuang") 
+    DestroyItem("kzkuang") 
+    DestroyItem("kzjujia")
+    GiveItemCreate("kzjujin",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+
+IF
+  Global("kzCromwell2","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("kzCromwell2","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("kzkuang",2)
+    TakePartyItemNum("kzduanj",1)
+    DestroyItem("kzkuang") 
+    DestroyItem("kzkuang") 
+    DestroyItem("kzduanj")
+    GiveItemCreate("kzduann",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+

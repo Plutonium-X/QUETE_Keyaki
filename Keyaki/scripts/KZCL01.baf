@@ -1,0 +1,70 @@
+IF
+Exists(Player1)
+Global("kzdeshanExist","KZCL01",0)
+THEN
+RESPONSE #100
+SetGlobal("kzdeshanExist","KZCL01",1)
+CreateCreature("kzdscre",[570.580],3)
+PlaySound("dsost1")
+Explore()
+END
+
+
+IF
+Global("kzstudents","GLOBAL",2)
+THEN
+RESPONSE #100
+ActionOverride("kzdscre",DestroySelf())
+SetGlobal("kzstudents","GLOBAL",3)
+DisplayStringHead(Player1,@136)
+END
+
+
+IF
+Exists(Player1)
+GlobalGT("kzshiti","GLOBAL",2)
+Global("kzdeshanExist","KZCL01",1)
+THEN
+RESPONSE #100
+CreateCreature("kzcpcre",[155.380],5)
+SetGlobal("kzdeshanExist","KZCL01",2)
+END
+
+
+IF
+Exists(Player1)
+Global("kzchangbin","GLOBAL",1)
+THEN
+RESPONSE #100
+CreateCreature("kzcbcre",[243.302],3)
+SetGlobal("kzchangbin","GLOBAL",2)
+END
+
+
+IF
+Exists(Player1)
+OR(2)
+Global("kzshenqi","GLOBAL",1)
+Global("kzshenqi","GLOBAL",2)
+Global("kzxueshExist","kzcl01",0)
+THEN
+RESPONSE #100
+SetGlobal("kzxueshExist","kzcl01",1)
+CreateCreature("kzpscre",[480.540],15)
+CreateCreature("kzswcre",[310.585],14)
+CreateCreature("kzjjcre",[375.535],14)
+CreateCreature("kzlzcre",[350.650],11)
+CreateCreature("kzljcre",[710.590],4)
+END
+
+
+IF
+Exists(Player1)
+GlobalGT("kzpingshou","GLOBAL",24)
+Global("kzshiesc","kzcl01",0)
+THEN
+RESPONSE #100
+ActionOverride("kzcpcre",DestroySelf())
+SetGlobal("kzshiesc","kzcl01",1)
+END
+

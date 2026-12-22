@@ -1,0 +1,15 @@
+IF
+Clicked([0])
+GlobalLT("kzjingzi","kzcl06",5)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@214)
+END
+
+IF
+Clicked([0])
+GlobalGT("kzjingzi","kzcl06",4)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@218)
+END

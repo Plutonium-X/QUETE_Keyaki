@@ -1,0 +1,29 @@
+IF
+NumDead("kzb1cre",1)
+NumDead("kzb2cre",1)
+NumDead("kzbscre",1)
+Global("kzshenqi","GLOBAL",14)
+THEN
+RESPONSE #100
+SetGlobal("kzshenqi","GLOBAL",15)
+SetGlobalTimer("kzchaonao","KZCL04",5)
+Continue()
+END
+
+
+IF
+Global("kzshenqi","GLOBAL",15)
+GlobalTimerExpired("kzchaonao","KZCL04")
+THEN
+RESPONSE #100
+SetGlobal("kzshenqi","GLOBAL",16)
+SetGlobal("kzpingshou","GLOBAL",21)
+SetGlobal("kzjianjing","GLOBAL",21)
+SetGlobal("kzlijia","GLOBAL",21)
+SetGlobal("kzshouwu","GLOBAL",21)	
+SetGlobal("kzlizuo","GLOBAL",21)		
+SetGlobal("kzchangbin","GLOBAL",21)
+ClearAllActions()
+StartCutSceneMode()
+StartCutScene("KZCUTJ7")
+END

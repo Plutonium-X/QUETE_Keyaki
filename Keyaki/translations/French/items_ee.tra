@@ -1,0 +1,286 @@
+@0=~Une botte de coriandre~
+@1=~Cette botte de coriandre est encore assez fraîche. La coriandre est un ingrédient et un condiment d'usage assez courant, mais tout le monde ne l'apprécie pas, car elle a une saveur très particulière.~
+
+@2=~Poupée de Rika~
+@3=~Cette poupée de forme humaine est peut-être bien cette « enfant » qui accompagne constamment Rika. Elle semble s'appeler Aoko... Rika est visiblement très attachée à ce jouet, qu'elle a pourtant égaré.~
+
+@4=~Produit de conservation~
+@5=~Vous avez obtenu ce produit de conservation auprès du « médecin » du quartier du Pont, qui n'était autre qu'un cornugon. Ce liquide empêche efficacement les cadavres de dégager une mauvaise odeur ou de se décomposer, mais présente de ce fait une certaine toxicité. Ne pas boire.~
+
+@6=~Part de gâteau~
+@7=~Cette part provient d'un gâteau rond confectionné par l'épouse de Daigro. Son parfum est alléchant, sa décoration à la crème fort jolie et sa texture moelleuse. Pourtant, vous avez l'impression que sa garniture contient des ingrédients difficiles à identifier.~
+
+@8=~Tas de charbon de bois~
+@9=~Ce tas de charbon de bois vous a été remis par le nain Anorinus. Il semble d'une grande pureté... ou plutôt, d'un noir profond.~
+
+@10=~Lettre de Daigro~
+@11=~Liste des premiers participants au projet :
+
+Nilu
+Yulina
+Rika
+Scarlett
+Risa
+Monia~
+
+@12=~Demande de congé de Daigro~
+@13=~La douleur m'est à nouveau insupportable.
+Je ne pourrai apparemment pas venir à l'académie aujourd'hui non plus.
+J'ignore combien de temps je pourrai encore supporter ces journées.
+Je te prie de bien vouloir me remplacer à nouveau jusqu'au mois prochain.
+Puisse cette lettre te trouver en bonne santé.
+Bien à toi, Daigro.
+
+                               <DAYANDMONTH>~
+
+@14=~Collier de fleurs de cerisier~
+@15=~Ce collier de facture simple présente un style oriental très marqué. Son créateur, un aventurier nommé Dachi, y a infusé par magie les connaissances et les expériences acquises durant toute une vie de voyages. Dès qu'il le porte, son possesseur semble retrouver les souvenirs du passé, ce qui accroît considérablement sa connaissance et sa compréhension du monde.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Connaissance : +10
+- Jets de sauvegarde : +1
+- Chance : +1
+
+Poids : 3~
+
+@16=~Pierre ioun d'essence de feu~
+@17=~Cette pierre ioun est née de la condensation d'une flamme vivante. Limpide comme du cristal, elle brille d'un rouge éclatant. La tenir en main procure une agréable sensation de chaleur. Elle confère à son porteur une résistance au feu et accroît sa vitalité ainsi que ses défenses.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Résistance au feu : +10 %
+- Points de vie maximums : +5 %
+- Régénération : 1 PV tous les 2 rounds
+
+Poids : 1~
+
+@18=~Robe d'archimage d'outreplan~
+@19=~Cette puissante robe ne semble pas appartenir au Plan matériel primaire. Elle est faite de matériaux que vous n'avez jamais rencontrés, d'une douceur incomparable au toucher, mais d'une froideur inhabituelle. Une faible lueur gris noirâtre l'enveloppe, comme pour vous attirer dans un autre espace. Cet équipement est fort précieux pour les lanceurs de sorts : il accroît leur vitesse d'incantation, leur résistance à la magie, leur intelligence et leur faculté de mémorisation.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Vitesse d'incantation : +1
+- Résistance à la magie : +5 %
+- Intelligence : +1
+- Peut mémoriser 1 sort supplémentaire de chacun des niveaux 1, 2 et 3
+
+CA : 5
+
+Conditions :
+Intelligence : 14
+
+Poids : 6~
+
+@20=~Rôdeur des profondeurs +4~
+@21=~Vous avez obtenu cette arme auprès d'un étrange individu surnommé « l'Expérimentateur ». Elle émet une mystérieuse lueur bleue, dense et insondable comme la mer, qui enveloppe son porteur d'effets magiques. Cette épée à deux mains semble faite de glace issue des profondeurs de l'océan, qui ne fond à aucune température. Comme cette arme de glace est très légère, son porteur la manie plus aisément. De plus, la lame semble s'allonger pendant le combat, infligeant des coups encore plus meurtriers à ses ennemis.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Attaques par round : +1
+- Portée d'attaque accrue
+- Résistance au froid : +15 %
+- À chaque coup porté, 15 % de chances que toutes les attaques infligent leurs dégâts maximaux pendant 10 secondes
+
+Dégâts : 2D4 +4, +4 dégâts de froid
+TAC0 : +4
+Type de dégâts : tranchant
+Facteur de vitesse : 3
+Type de compétence : épée à deux mains
+Type : à une main
+
+Conditions :
+Force : 10
+
+Poids : 10~
+
+@22=~Anneau du directeur~
+@23=~Cet anneau aux gravures particulièrement soignées était autrefois porté par le directeur de l'Académie Keyaki. Symbole de son rang, il est imprégné d'une puissante magie qui procure à son porteur divers avantages, rehaussant notamment son charisme et sa sagesse, tout en renforçant sa protection contre les blessures.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Sagesse : +1
+- Charisme : +1
+- Résistance aux dégâts tranchants : +5 %
+- Résistance aux dégâts contondants : +5 %~
+
+@24=~Cape de la jeunesse~
+@25=~Cette cape a été confectionnée sur mesure pour chacune des élèves de l'Académie Keyaki. D'une coupe très moderne, elle est faite de matériaux de grande qualité et dégage encore un agréable parfum. Dès que vous l'enfilez, vous sentez revenir toute la vigueur de votre jeunesse.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Constitution : +1
+- CA : +1
+- Beauté de la nature, 1 fois par jour (instantané)
+
+Poids : 3~
+
+@26=~Kiwi~
+@27=~Ce fruit insolite provient de Kozakura, une nation insulaire de Kara-Tur. Il présente un aspect original, avec sa peau duveteuse et sa chair vert-jaune parsemée de pépins noirs. Son goût est très acide et laisse une légère sensation de picotement en bouche.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Résistance à l'acide : +5 % (permanent)
+- Résistance à l'électricité : +5 % (permanent)
+
+Poids : 1~
+
+@28=~Mouchoir de Kazaki~
+@29=~Ce mouchoir carré est tout neuf et dégage encore un doux parfum. Il vient de madame Kazaki, de l'Académie Keyaki, et son style convient parfaitement à une femme d'âge mûr.~
+
+@30=~Gants d'ingénierie mécanique~
+@31=~L'extérieur de ces gants est recouvert d'un cuir animal épais, tandis que l'intérieur est constitué d'un assemblage de mécanismes de précision. Lorsque le porteur remue les doigts, on entend les pièces mécaniques frotter les unes contre les autres. Ils appartenaient jadis à un mécanicien chevronné qui s'en est servi pour fabriquer d'innombrables machines complexes. Les porter améliore toutes les compétences ayant trait à la mécanique.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Détection des pièges : +10 %
+- Pose de pièges : +10 %
+- Crochetage : +10 %
+
+Poids : 2~
+
+@32=~Minerai de cristal de glace~
+@33=~Ce morceau de minerai de cristal de glace est ce qui reste après la destruction d'un être de glace cristallisée. La pierre est transparente, extrêmement lisse et brillante, au point de refléter la lumière alentour. Elle dégage une aura glaciale. Lorsque vous la tenez en main, vous percevez encore l'énergie magique qu'elle renferme.~
+
+@34=~Rôdeur des profondeurs +5~
+@35=~Vous avez obtenu cette arme auprès d'un étrange individu surnommé « l'Expérimentateur ». Elle émet une mystérieuse lueur bleue, dense et insondable comme la mer, qui enveloppe son porteur d'effets magiques. Cette épée à deux mains semble faite de glace issue des profondeurs de l'océan, qui ne fond à aucune température. Comme cette arme de glace est très légère, son porteur la manie plus aisément. De plus, la lame semble s'allonger pendant le combat, infligeant des coups encore plus meurtriers à ses ennemis.
+
+Après avoir absorbé l'énergie magique contenue dans le minerai de cristal de glace, cette arme a vu toutes ses propriétés renforcées.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Attaques par round : +1
+- Portée d'attaque accrue
+- Résistance au froid : +20 %
+- À chaque coup porté, 20 % de chances que toutes les attaques infligent leurs dégâts maximaux pendant 10 secondes
+
+Dégâts : 2D4 +5, +5 dégâts de froid
+TAC0 : +5
+Type de dégâts : tranchant
+Facteur de vitesse : 3
+Type de compétence : épée à deux mains
+Type : à une main
+
+Conditions :
+Force : 10
+
+Poids : 10~
+
+@36=~Album des élèves~
+@37=~Cet album de l'Académie Keyaki contenait les portraits de toutes les élèves. Mais après leur enlèvement par Tassied, son contenu a été dispersé. Il n'en reste aujourd'hui qu'un seul portrait, que vous pouvez en retirer pour le conserver en souvenir.~
+@38=~Portrait de Scarlett~
+@39=~Voici un portrait de Scarlett, élève de Keyaki. Elle est originaire de la famille Yuka de Kozakura, une maison noble jouissant d'une grande renommée locale. Cela explique sa remarquable éducation et son élégance. Scarlett a commencé l'équitation dès son plus jeune âge et a pris part à des compétitions de haut niveau, remportant un championnat de dressage. Ses couleurs préférées sont le jaune, le rose et le bleu pâle.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Constitution : +1 (permanent)~
+@40=~Portrait de Yulina~
+@41=~Voici un portrait de Yulina, élève de Keyaki. Admise à l'académie grâce à ses excellents résultats aux examens d'entrée, Yulina est vite devenue une élève brillante, au centre de toutes les attentions. Elle fait preuve d'un sang-froid inhabituel pour son âge, qui lui permet de prendre les bonnes décisions sous pression. Mais derrière son apparence de personne digne de confiance se cache un caractère enfantin méconnu de tous.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Intelligence : +1 (permanent)~
+@42=~Portrait de Risa~
+@43=~Voici un portrait de Risa, élève de Keyaki. De prime abord, elle paraît incontestablement la moins accessible de toutes les élèves. Son apparence froide et son caractère fier et solitaire intimident les autres. Mais ceux qui la connaissent savent reconnaître son attention et son affection pour autrui. Lors de son arrivée à l'académie, elle préférait les cheveux longs. Elle arbore désormais une coupe courte qui lui donne davantage d'assurance.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Force : +1 (permanent)~
+@44=~Portrait de Rika~
+@45=~Voici un portrait de Rika, élève de Keyaki. Rika est l'aînée de toutes les élèves, mais presque personne ne la considère comme telle. En effet, elle n'en a guère la prestance et sa nature distraite oblige souvent les autres à prendre soin d'elle. Rika vit sans souci dans son propre univers, ce qui l'amène fréquemment à répondre aux salutations par un silence énigmatique.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Sagesse : +1 (permanent)~
+@46=~Portrait de Nilu~
+@47=~Voici un portrait de Nilu, élève de Keyaki. Elle a été la dernière à intégrer l'académie, car ses parents n'approuvaient pas sa décision au départ. Arrivée en cours d'année, elle est quelquefois préoccupée par sa situation particulière. Ses résultats sont excellents : elle peut prétendre au titre de meilleure élève et surpasse presque tous ses camarades du même âge dans la plupart des domaines. Cela lui impose aussi une pression dont elle discerne mal l'origine.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Dextérité : +1 (permanent)~
+@48=~Portrait de Monia~
+@49=~Voici un portrait de Monia, élève de Keyaki. Sa famille est très aisée, ce qui lui a permis d'intégrer l'académie presque sans passer les examens. Peut-être parce qu'elle côtoie les différentes classes sociales depuis son enfance, Monia nourrit des ambitions plus grandes que celles des autres, mais cette attitude crée également une certaine distance entre elles. Lorsqu'on lui demande pourquoi elle accorde tant d'importance à son apparence, elle répond que c'est une préparation indispensable pour son avenir.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Charisme : +1 (permanent)~
+@50=~Phonographe de cristal~
+@51=~Un phonographe est un appareil qui utilise la magie pour actionner un mécanisme produisant une musique fort agréable à entendre. Les composants internes de ce phonographe sont faits de minerai de cristal de glace. Au contact des élèves de Keyaki, il a cristallisé les souvenirs de l'académie.~
+
+@52=~Revanche démultipliée +3~
+@53=~Cette puissante épée courte est née de l'âme de la fille de Tassied, qui a absorbé le pouvoir d'un miroir magique de cristal de glace. Tassied était un simple paysan de Kara-Tur. Il ne rencontra sa femme qu'à un âge mûr, mais celle-ci mourut malheureusement en couches. Comme frappée d'une malédiction, sa fille souffrait depuis l'enfance d'une infirmité des deux jambes qui l'empêchait de marcher normalement. Après l'avoir élevée pendant plus de dix ans au prix d'immenses sacrifices, Tassied ne put finalement plus supporter cette situation. Il gravit une montagne en portant sa fille sur le dos et, dans un égarement, la précipita dans le vide. Lorsqu'il prit conscience de son acte, elle était déjà à l'agonie. Tassied parvint ensuite à préserver l'âme de sa fille et jura de lui rendre un corps sain.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Multiplicateur d'attaque sournoise : +1
+- Portée d'attaque accrue
+- Résistance aux dégâts magiques : +15 %
+- À chaque coup porté, 15 % de chances que toutes les attaques du round suivant soient considérées comme des attaques sournoises
+
+Dégâts : 1D6 +3, +3 dégâts de froid
+TAC0 : +3
+Type de dégâts : perforant
+Facteur de vitesse : 0
+Type de compétence : épée courte
+Type : à une main
+
+Conditions :
+Force : 5
+
+Poids : 1~
+
+@54=~Revanche démultipliée +4~
+@55=~Cette puissante épée courte est née de l'âme de la fille de Tassied, qui a absorbé le pouvoir d'un miroir magique de cristal de glace. Tassied était un simple paysan de Kara-Tur. Il ne rencontra sa femme qu'à un âge mûr, mais celle-ci mourut malheureusement en couches. Comme frappée d'une malédiction, sa fille souffrait depuis l'enfance d'une infirmité des deux jambes qui l'empêchait de marcher normalement. Après l'avoir élevée pendant plus de dix ans au prix d'immenses sacrifices, Tassied ne put finalement plus supporter cette situation. Il gravit une montagne en portant sa fille sur le dos et, dans un égarement, la précipita dans le vide. Lorsqu'il prit conscience de son acte, elle était déjà à l'agonie. Tassied parvint ensuite à préserver l'âme de sa fille et jura de lui rendre un corps sain.
+
+Après avoir absorbé l'énergie magique contenue dans le minerai de cristal de glace, cette arme a vu toutes ses propriétés renforcées.
+
+PARAMÈTRES :
+
+Capacités d'équipement :
+- Multiplicateur d'attaque sournoise : +1
+- Portée d'attaque accrue
+- Résistance aux dégâts magiques : +20 %
+- À chaque coup porté, 20 % de chances que toutes les attaques du round suivant soient considérées comme des attaques sournoises
+
+Dégâts : 1D6 +4, +4 dégâts de froid
+TAC0 : +4
+Type de dégâts : perforant
+Facteur de vitesse : 0
+Type de compétence : épée courte
+Type : à une main
+
+Conditions :
+Force : 5
+
+Poids : 1~
+@56=~Parchemin d'anniversaire~
+@57=~Ce parchemin glacé indique la date d'anniversaire de la fille de Tassied et comporte un dessin d'une fête d'anniversaire, manifestement réalisé par un enfant. Tassied essaya de rendre un corps à sa fille par des procédés de transformation, mais après de longues années d'expériences infructueuses, son esprit sombra progressivement dans la confusion. Le souvenir de sa fille s'effaça peu à peu, jusqu'à ce qu'il ne se rappelle plus que la nécessité de trouver un nouveau réceptacle pour son âme. D'innombrables femmes en ont peut-être été victimes, mais c'est une histoire que vous ne connaîtrez jamais.~
+@58=~Bâton d'emprisonnement~
+@59=~Ce genre de bâton fait partie de l'équipement des prêtres de haut rang de Velsharoon. L'énergie nécromantique qu'il renferme peut emprisonner des créatures, aussi puissantes soient-elles. Après avoir perdu sa fille, Tassied fut accablé de chagrin. Pour réparer sa faute, il quitta seul Kara-Tur vers l'ouest, où le hasard le conduisit auprès du propriétaire de ce bâton. Mais rien n'arrive par simple coïncidence : les prêtres de Velsharoon savent percevoir le souffle de la mort et reconnaître aisément les âmes susceptibles de se perdre dans des expériences sur la vie et la mort.
+
+PARAMÈTRES :
+
+Capacités de charge :
+- Emprisonnement, 1 fois par jour (instantané)
+
+Conditions :
+Intelligence : 9
+
+Poids : 1~
+@60=~Ouvrir~

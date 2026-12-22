@@ -1,0 +1,8 @@
+IF
+Clicked([0])
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@220)
+ActionOverride(Player1,ApplySpellRES("SPWI503",Myself))
+END
+

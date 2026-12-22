@@ -1,0 +1,147 @@
+
+COPY ~keyaki/items/kzxiang.itm~ ~override~
+  SAY NAME1 @0
+  SAY NAME2 @0
+  SAY DESC  @1
+
+COPY ~keyaki/items/kzlaoko.itm~ ~override~
+  SAY NAME1 @2
+  SAY NAME2 @2
+  SAY DESC  @3
+
+COPY ~keyaki/items/kzfanfu.itm~ ~override~
+  SAY NAME1 @4
+  SAY NAME2 @4
+  SAY DESC  @5
+
+COPY ~keyaki/items/kzdanga.itm~ ~override~
+  SAY NAME1 @6
+  SAY NAME2 @6
+  SAY DESC  @7
+
+COPY ~keyaki/items/kzhuosh.itm~ ~override~
+  SAY NAME1 @8
+  SAY NAME2 @8
+  SAY DESC  @9
+  
+COPY ~keyaki/items/kzxinji.itm~ ~override~
+  SAY NAME1 @10
+  SAY NAME2 @10
+  SAY DESC  @11
+
+COPY ~keyaki/items/kzjiato.itm~ ~override~
+  SAY NAME1 @12
+  SAY NAME2 @12
+  SAY DESC  @13
+  
+COPY ~keyaki/items/kzshufu.itm~ ~override~
+  SAY NAME2 @14
+  SAY DESC  @15
+  
+COPY ~keyaki/items/kzbazhu.itm~ ~override~
+  SAY NAME2 @16
+  SAY DESC  @17
+
+COPY ~keyaki/items/kzyada.itm~ ~override~
+  SAY NAME2 @18
+  SAY DESC  @19
+
+COPY ~keyaki/ee/kzjujia.itm~ ~override~
+  SAY NAME2 @20
+  SAY DESC  @21
+
+COPY ~keyaki/items/kzrings.itm~ ~override~
+  SAY NAME2 @22
+  SAY DESC  @23
+
+COPY ~keyaki/items/kzdouep.itm~ ~override~
+  SAY NAME2 @24
+  SAY DESC  @25
+
+COPY ~keyaki/items/kzmihou.itm~ ~override~
+  SAY NAME2 @26
+  SAY DESC  @27
+
+COPY ~keyaki/items/kzshoup.itm~ ~override~
+  SAY NAME2 @28
+  SAY DESC  @29
+
+COPY ~keyaki/items/kzshout.itm~ ~override~
+  SAY NAME2 @30
+  SAY DESC  @31
+
+COPY ~keyaki/items/kzkuang.itm~ ~override~
+  SAY NAME1 @32
+  SAY NAME2 @32
+  SAY DESC  @33
+
+COPY ~keyaki/ee/kzjujin.itm~ ~override~
+  SAY NAME1 @34
+  SAY NAME2 @34
+  SAY DESC  @35
+
+COPY ~keyaki/items/kzbook1.itm~ ~override~
+  SAY NAME1 @36
+  SAY NAME2 @36
+  SAY DESC  @37
+  APPEND ~ItemDial.2da~ ~kzbook1       9999  kzbook1~
+
+COPY ~override/ItemDial.2da~ ~override~
+  REPLACE ~9999~ @60
+
+COPY ~keyaki/items/kzxiejj.itm~ ~override~
+  SAY NAME1 @38
+  SAY NAME2 @38
+  SAY DESC  @39
+
+COPY ~keyaki/items/kzxieps.itm~ ~override~
+  SAY NAME1 @40
+  SAY NAME2 @40
+  SAY DESC  @41
+
+COPY ~keyaki/items/kzxielz.itm~ ~override~
+  SAY NAME1 @42
+  SAY NAME2 @42
+  SAY DESC  @43
+
+COPY ~keyaki/items/kzxielj.itm~ ~override~
+  SAY NAME1 @44
+  SAY NAME2 @44
+  SAY DESC  @45
+
+COPY ~keyaki/items/kzxiecb.itm~ ~override~
+  SAY NAME1 @46
+  SAY NAME2 @46
+  SAY DESC  @47
+
+COPY ~keyaki/items/kzxiesw.itm~ ~override~
+  SAY NAME1 @48
+  SAY NAME2 @48
+  SAY DESC  @49
+
+COPY ~keyaki/items/kzbook2.itm~ ~override~
+  SAY NAME1 @50
+  SAY NAME2 @50
+  SAY DESC  @51
+  APPEND ~ItemDial.2da~ ~kzbook2       9999  kzbook2~
+
+COPY ~override/ItemDial.2da~ ~override~
+  REPLACE ~9999~ @60
+
+COPY ~keyaki/items/kzduanj.itm~ ~override~
+  SAY NAME2 @52
+  SAY DESC  @53
+
+COPY ~keyaki/items/kzduann.itm~ ~override~
+  SAY NAME1 @54
+  SAY NAME2 @54
+  SAY DESC  @55
+
+COPY ~keyaki/items/kzmimaz.itm~ ~override~
+  SAY NAME1 @56
+  SAY NAME2 @56
+  SAY DESC  @57
+
+COPY ~keyaki/items/kzwand1.itm~ ~override~
+  SAY NAME2 @58
+  SAY DESC  @59

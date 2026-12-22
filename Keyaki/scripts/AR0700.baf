@@ -1,0 +1,44 @@
+IF
+Global("kzarea","AR0700",0)
+THEN
+RESPONSE #100
+SetGlobal("kzarea","AR0700",1)
+AddMapNote([4150.3500],@24)
+Continue()
+END
+
+
+IF
+Global("kzlijiaExist","AR0700",0)
+Global("kzstudents","GLOBAL",1)
+THEN
+RESPONSE #100
+SetGlobal("kzlijiaExist","AR0700",1)
+CreateCreature("kzljcre",[2750.2280],10)
+Continue()
+END
+
+
+IF
+NumDead("HAQUAT",1)
+Global("kzlijia","GLOBAL",1)
+Global("kzaoko","ar0700",1)
+Global("kzaokoinbag","ar0700",0)
+THEN
+RESPONSE #100
+ActionOverride("Bag 1",CreateItem("kzlaoko",1,0,0))
+SetGlobal("kzaokoinbag","ar0700",1)
+Continue()
+END
+
+
+IF
+Global("kzaokoinbag","ar0700",1)
+PartyHasItem("kzlaoko")
+THEN
+RESPONSE #100
+SetGlobal("kzaokoinbag","ar0700",2)
+SetGlobal("kzaoko","ar0700",2)
+Continue()
+END
+

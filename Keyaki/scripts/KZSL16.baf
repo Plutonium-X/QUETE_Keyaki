@@ -1,0 +1,28 @@
+IF
+Clicked([0])
+Global("kzjingzi","kzcl06",0)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@215)
+SetGlobal("kzjingzi","kzcl06",1)
+END
+
+
+IF
+Clicked([0])
+Global("kzjingzi","kzcl06",1)
+THEN 
+RESPONSE #100
+//DisplayStringHead(Myself,@216)
+SetGlobal("kzjingzi","kzcl06",2)
+CreateCreature("kzxnver",[261.238],14)
+END
+
+
+IF
+Clicked([0])
+GlobalGT("kzjingzi","kzcl06",1)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@150)
+END
