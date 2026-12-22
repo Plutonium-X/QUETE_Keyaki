@@ -1,4 +1,4 @@
-# L'Académie keyaki
+# L'Académie Keyaki
 
 Une nouvelle académie a ouvert ses portes sur la Promenade de Waukyne. Elle donne accès à une longue quête incluant :
 - 2 nouveaux lieux accessibles : l'Académie Keyaki et une salle secrète sous-marine.
